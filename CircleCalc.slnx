@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ConsoleApplication1.vcxproj" Id="03c6fa1a-46d2-41d9-870c-bca05fbe4690" />
+  <Project Path="CircleCalc.vcxproj" Id="03c6fa1a-46d2-41d9-870c-bca05fbe4690" />
 </Solution>
