@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "C/C++: build CircleCalc (MinGW)",
+      "type": "process",
+      "command": "C:\\mingw64\\bin\\g++.exe",
+      "args": [
+        "-std=c++2a",
+        "-Wall",
+        "-Wextra",
+        "-pedantic",
+        "-g",
+        "${workspaceFolder}\\CircleCalc.cpp",
+        "-o",
+        "${workspaceFolder}\\CircleCalc.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
